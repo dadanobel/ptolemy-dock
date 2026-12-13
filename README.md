@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/ptolemy-dock-os9-metalfx.png" alt="Ptolemy Dock" width="640"></p>
+
 # Ptolemy Dock
 
 The Mac OS X Dock's behaviour for Mac OS 9, drawn with the Appearance Manager like the rest of Platinum. It is an
